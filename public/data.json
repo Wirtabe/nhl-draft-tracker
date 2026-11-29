@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:53:55.146936+00:00",
+  "generated_at": "2026-11-29T19:05:45.137540+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -324,7 +324,7 @@
     {
       "coach": "Jarno",
       "name": "Old Stars",
-      "points": 431,
+      "points": 432,
       "players": [
         {
           "draft_number": 6,
@@ -378,10 +378,10 @@
           "nhl_id": 8478550,
           "matched_name": "Artemi Panarin",
           "goals": 10,
-          "assists": 14,
+          "assists": 15,
           "wins": 0,
           "shutouts": 0,
-          "points": 24,
+          "points": 25,
           "games_played": 20,
           "status": "ok",
           "stats_source": "game-log"
