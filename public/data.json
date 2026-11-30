@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:28:37.834499+00:00",
+  "generated_at": "2026-11-30T23:36:55.514457+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -239,7 +239,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 26,
-          "games_played": 26,
+          "games_played": 27,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -472,7 +472,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 22,
-          "games_played": 28,
+          "games_played": 29,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -632,7 +632,7 @@
     {
       "coach": "Aleksi",
       "name": "Titta på ylähylly",
-      "points": 426,
+      "points": 427,
       "players": [
         {
           "draft_number": 3,
@@ -776,11 +776,11 @@
           "nhl_id": 8481528,
           "matched_name": "Dylan Cozens",
           "goals": 7,
-          "assists": 11,
+          "assists": 12,
           "wins": 0,
           "shutouts": 0,
-          "points": 18,
-          "games_played": 28,
+          "points": 19,
+          "games_played": 29,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -885,7 +885,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 16,
-          "games_played": 20,
+          "games_played": 21,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1248,7 +1248,7 @@
     {
       "coach": "Valtteri",
       "name": "Pallivahan Pallo",
-      "points": 409,
+      "points": 412,
       "players": [
         {
           "draft_number": 5,
@@ -1301,12 +1301,12 @@
           "position": "H",
           "nhl_id": 8482116,
           "matched_name": "Tim Stützle",
-          "goals": 15,
+          "goals": 16,
           "assists": 18,
           "wins": 0,
           "shutouts": 0,
-          "points": 33,
-          "games_played": 28,
+          "points": 34,
+          "games_played": 29,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1376,12 +1376,12 @@
           "position": "H",
           "nhl_id": 8474564,
           "matched_name": "Steven Stamkos",
-          "goals": 13,
-          "assists": 12,
+          "goals": 14,
+          "assists": 13,
           "wins": 0,
           "shutouts": 0,
-          "points": 25,
-          "games_played": 26,
+          "points": 27,
+          "games_played": 27,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1824,7 +1824,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 14,
-          "games_played": 24,
+          "games_played": 25,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1967,7 +1967,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 29,
-          "games_played": 26,
+          "games_played": 27,
           "status": "ok",
           "stats_source": "game-log"
         },
