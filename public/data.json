@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:30:41.399315+00:00",
+  "generated_at": "2026-12-05T22:46:21.315172+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -16,7 +16,7 @@
     {
       "coach": "Janne",
       "name": "Häpykarvan Lämäri",
-      "points": 513,
+      "points": 517,
       "players": [
         {
           "draft_number": 7,
@@ -44,7 +44,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 37,
-          "games_played": 29,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -59,7 +59,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 28,
-          "games_played": 29,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -84,12 +84,12 @@
           "position": "H",
           "nhl_id": 8477933,
           "matched_name": "Sam Reinhart",
-          "goals": 12,
+          "goals": 13,
           "assists": 14,
           "wins": 0,
           "shutouts": 0,
-          "points": 26,
-          "games_played": 29,
+          "points": 27,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -220,11 +220,11 @@
           "nhl_id": 8481542,
           "matched_name": "Moritz Seider",
           "goals": 1,
-          "assists": 15,
+          "assists": 16,
           "wins": 0,
           "shutouts": 0,
-          "points": 16,
-          "games_played": 28,
+          "points": 17,
+          "games_played": 29,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -235,11 +235,11 @@
           "nhl_id": 8474600,
           "matched_name": "Roman Josi",
           "goals": 4,
-          "assists": 23,
+          "assists": 24,
           "wins": 0,
           "shutouts": 0,
-          "points": 27,
-          "games_played": 28,
+          "points": 28,
+          "games_played": 29,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -265,11 +265,11 @@
           "nhl_id": 8477495,
           "matched_name": "Seth Jones",
           "goals": 4,
-          "assists": 24,
+          "assists": 25,
           "wins": 0,
           "shutouts": 0,
-          "points": 28,
-          "games_played": 29,
+          "points": 29,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -632,7 +632,7 @@
     {
       "coach": "Akseli",
       "name": "Kiven Kovat",
-      "points": 456,
+      "points": 458,
       "players": [
         {
           "draft_number": 2,
@@ -716,11 +716,11 @@
           "nhl_id": 8483515,
           "matched_name": "Juraj Slafkovský",
           "goals": 4,
-          "assists": 12,
+          "assists": 13,
           "wins": 0,
           "shutouts": 0,
-          "points": 16,
-          "games_played": 29,
+          "points": 17,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -825,7 +825,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 25,
-          "games_played": 26,
+          "games_played": 27,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -865,12 +865,12 @@
           "position": "P",
           "nhl_id": 8480865,
           "matched_name": "Noah Dobson",
-          "goals": 0,
+          "goals": 1,
           "assists": 9,
           "wins": 0,
           "shutouts": 0,
-          "points": 9,
-          "games_played": 29,
+          "points": 10,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -940,7 +940,7 @@
     {
       "coach": "Aleksi",
       "name": "Titta på ylähylly",
-      "points": 447,
+      "points": 449,
       "players": [
         {
           "draft_number": 3,
@@ -1009,11 +1009,11 @@
           "nhl_id": 8482078,
           "matched_name": "Lucas Raymond",
           "goals": 11,
-          "assists": 15,
+          "assists": 16,
           "wins": 0,
           "shutouts": 0,
-          "points": 26,
-          "games_played": 28,
+          "points": 27,
+          "games_played": 29,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1129,11 +1129,11 @@
           "nhl_id": 8483457,
           "matched_name": "Lane Hutson",
           "goals": 5,
-          "assists": 20,
+          "assists": 21,
           "wins": 0,
           "shutouts": 0,
-          "points": 25,
-          "games_played": 29,
+          "points": 26,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1248,7 +1248,7 @@
     {
       "coach": "Valtteri",
       "name": "Pallivahan Pallo",
-      "points": 439,
+      "points": 445,
       "players": [
         {
           "draft_number": 5,
@@ -1256,12 +1256,12 @@
           "position": "H",
           "nhl_id": 8480018,
           "matched_name": "Nick Suzuki",
-          "goals": 10,
-          "assists": 11,
+          "goals": 11,
+          "assists": 12,
           "wins": 0,
           "shutouts": 0,
-          "points": 21,
-          "games_played": 23,
+          "points": 23,
+          "games_played": 24,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1272,11 +1272,11 @@
           "nhl_id": 8477956,
           "matched_name": "David Pastrnak",
           "goals": 11,
-          "assists": 21,
+          "assists": 22,
           "wins": 0,
           "shutouts": 0,
-          "points": 32,
-          "games_played": 25,
+          "points": 33,
+          "games_played": 26,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1291,7 +1291,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 21,
-          "games_played": 29,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1377,11 +1377,11 @@
           "nhl_id": 8474564,
           "matched_name": "Steven Stamkos",
           "goals": 16,
-          "assists": 14,
+          "assists": 15,
           "wins": 0,
           "shutouts": 0,
-          "points": 30,
-          "games_played": 28,
+          "points": 31,
+          "games_played": 29,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1543,10 +1543,10 @@
           "matched_name": "Jeremy Swayman",
           "goals": 0,
           "assists": 1,
-          "wins": 11,
+          "wins": 12,
           "shutouts": 1,
-          "points": 25,
-          "games_played": 20,
+          "points": 27,
+          "games_played": 21,
           "status": "ok",
           "stats_source": "game-log"
         }
@@ -1556,7 +1556,7 @@
     {
       "coach": "Juho",
       "name": "Hockey Pucks",
-      "points": 435,
+      "points": 436,
       "players": [
         {
           "draft_number": 4,
@@ -1659,7 +1659,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 2,
-          "games_played": 4,
+          "games_played": 5,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1704,7 +1704,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 17,
-          "games_played": 26,
+          "games_played": 27,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1715,11 +1715,11 @@
           "nhl_id": 8484166,
           "matched_name": "Adam Fantilli",
           "goals": 7,
-          "assists": 5,
+          "assists": 6,
           "wins": 0,
           "shutouts": 0,
-          "points": 12,
-          "games_played": 26,
+          "points": 13,
+          "games_played": 27,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1779,7 +1779,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 14,
-          "games_played": 21,
+          "games_played": 22,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1864,7 +1864,7 @@
     {
       "coach": "Riku",
       "name": "Söhlöt",
-      "points": 397,
+      "points": 402,
       "players": [
         {
           "draft_number": 1,
@@ -1888,11 +1888,11 @@
           "nhl_id": 8477493,
           "matched_name": "Aleksander Barkov",
           "goals": 1,
-          "assists": 2,
+          "assists": 3,
           "wins": 0,
           "shutouts": 0,
-          "points": 3,
-          "games_played": 7,
+          "points": 4,
+          "games_played": 8,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1962,12 +1962,12 @@
           "position": "H",
           "nhl_id": 8476887,
           "matched_name": "Filip Forsberg",
-          "goals": 11,
+          "goals": 12,
           "assists": 19,
           "wins": 0,
           "shutouts": 0,
-          "points": 30,
-          "games_played": 28,
+          "points": 31,
+          "games_played": 29,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1977,12 +1977,12 @@
           "position": "H",
           "nhl_id": 8479987,
           "matched_name": "Morgan Geekie",
-          "goals": 7,
-          "assists": 17,
+          "goals": 9,
+          "assists": 18,
           "wins": 0,
           "shutouts": 0,
-          "points": 24,
-          "games_played": 27,
+          "points": 27,
+          "games_played": 28,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1997,7 +1997,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 19,
-          "games_played": 28,
+          "games_played": 29,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -2132,7 +2132,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 9,
-          "games_played": 28,
+          "games_played": 29,
           "status": "ok",
           "stats_source": "game-log"
         },
