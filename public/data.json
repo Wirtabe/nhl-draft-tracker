@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:00:12.705197+00:00",
+  "generated_at": "2026-12-08T02:53:23.972433+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -16,7 +16,7 @@
     {
       "coach": "Janne",
       "name": "Häpykarvan Lämäri",
-      "points": 535,
+      "points": 536,
       "players": [
         {
           "draft_number": 7,
@@ -205,11 +205,11 @@
           "nhl_id": 8480069,
           "matched_name": "Cale Makar",
           "goals": 7,
-          "assists": 22,
+          "assists": 23,
           "wins": 0,
           "shutouts": 0,
-          "points": 29,
-          "games_played": 25,
+          "points": 30,
+          "games_played": 26,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -337,7 +337,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 30,
-          "games_played": 25,
+          "games_played": 26,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -592,7 +592,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 15,
-          "games_played": 28,
+          "games_played": 29,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -750,7 +750,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 8,
-          "games_played": 11,
+          "games_played": 12,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1118,7 +1118,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 25,
-          "games_played": 29,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1764,7 +1764,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 26,
-          "games_played": 29,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1839,7 +1839,7 @@
           "wins": 12,
           "shutouts": 1,
           "points": 26,
-          "games_played": 20,
+          "games_played": 21,
           "status": "ok",
           "stats_source": "game-log"
         },
