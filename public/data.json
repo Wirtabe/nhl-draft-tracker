@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:33:18.599795+00:00",
+  "generated_at": "2026-12-10T03:31:24.696307+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -16,7 +16,7 @@
     {
       "coach": "Janne",
       "name": "Häpykarvan Lämäri",
-      "points": 554,
+      "points": 560,
       "players": [
         {
           "draft_number": 7,
@@ -174,12 +174,12 @@
           "position": "H",
           "nhl_id": 8478414,
           "matched_name": "Timo Meier",
-          "goals": 11,
-          "assists": 9,
+          "goals": 12,
+          "assists": 10,
           "wins": 0,
           "shutouts": 0,
-          "points": 20,
-          "games_played": 31,
+          "points": 22,
+          "games_played": 32,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -224,7 +224,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 17,
-          "games_played": 29,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -296,10 +296,10 @@
           "matched_name": "Jake Oettinger",
           "goals": 0,
           "assists": 0,
-          "wins": 16,
-          "shutouts": 5,
-          "points": 42,
-          "games_played": 23,
+          "wins": 17,
+          "shutouts": 6,
+          "points": 46,
+          "games_played": 24,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -632,7 +632,7 @@
     {
       "coach": "Akseli",
       "name": "Kiven Kovat",
-      "points": 481,
+      "points": 484,
       "players": [
         {
           "draft_number": 2,
@@ -895,12 +895,12 @@
           "position": "P",
           "nhl_id": 8482684,
           "matched_name": "Luke Hughes",
-          "goals": 11,
-          "assists": 10,
+          "goals": 12,
+          "assists": 12,
           "wins": 0,
           "shutouts": 0,
-          "points": 21,
-          "games_played": 31,
+          "points": 24,
+          "games_played": 32,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -940,7 +940,7 @@
     {
       "coach": "Aleksi",
       "name": "Titta på ylähylly",
-      "points": 479,
+      "points": 482,
       "players": [
         {
           "draft_number": 3,
@@ -1013,7 +1013,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 27,
-          "games_played": 29,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1068,12 +1068,12 @@
           "position": "H",
           "nhl_id": 8480002,
           "matched_name": "Nico Hischier",
-          "goals": 14,
+          "goals": 17,
           "assists": 15,
           "wins": 0,
           "shutouts": 0,
-          "points": 29,
-          "games_played": 31,
+          "points": 32,
+          "games_played": 32,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1556,7 +1556,7 @@
     {
       "coach": "Juho",
       "name": "Hockey Pucks",
-      "points": 471,
+      "points": 473,
       "players": [
         {
           "draft_number": 4,
@@ -1625,11 +1625,11 @@
           "nhl_id": 8481559,
           "matched_name": "Jack Hughes",
           "goals": 15,
-          "assists": 29,
+          "assists": 31,
           "wins": 0,
           "shutouts": 0,
-          "points": 44,
-          "games_played": 31,
+          "points": 46,
+          "games_played": 32,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1997,7 +1997,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 19,
-          "games_played": 29,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -2102,7 +2102,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 16,
-          "games_played": 31,
+          "games_played": 32,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -2132,7 +2132,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 9,
-          "games_played": 29,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
