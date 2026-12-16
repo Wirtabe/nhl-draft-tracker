@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:59:04.796352+00:00",
+  "generated_at": "2026-12-16T15:53:36.093568+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -244,7 +244,7 @@
         521,
         521,
         531,
-        533
+        536
       ]
     },
     {
@@ -326,7 +326,7 @@
         514,
         519,
         520,
-        523
+        527
       ]
     },
     {
@@ -408,7 +408,7 @@
         503,
         508,
         511,
-        518
+        523
       ]
     },
     {
@@ -1563,9 +1563,9 @@
       "date": "2026-12-15",
       "teams": {
         "Söhlöt": 460,
-        "Kiven Kovat": 533,
-        "Titta på ylähylly": 523,
-        "Hockey Pucks": 518,
+        "Kiven Kovat": 536,
+        "Titta på ylähylly": 527,
+        "Hockey Pucks": 523,
         "Pallivahan Pallo": 518,
         "Old Stars": 542,
         "Häpykarvan Lämäri": 597
