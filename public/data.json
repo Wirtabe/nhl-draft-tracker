@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:06:39.056432+00:00",
+  "generated_at": "2026-12-19T11:53:05.387470+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -324,7 +324,7 @@
     {
       "coach": "Jarno",
       "name": "Old Stars",
-      "points": 559,
+      "points": 560,
       "players": [
         {
           "draft_number": 6,
@@ -348,11 +348,11 @@
           "nhl_id": 8478403,
           "matched_name": "Jack Eichel",
           "goals": 13,
-          "assists": 29,
+          "assists": 30,
           "wins": 0,
           "shutouts": 0,
-          "points": 42,
-          "games_played": 35,
+          "points": 43,
+          "games_played": 36,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -502,7 +502,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 30,
-          "games_played": 31,
+          "games_played": 32,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -577,7 +577,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 13,
-          "games_played": 35,
+          "games_played": 36,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -632,7 +632,7 @@
     {
       "coach": "Akseli",
       "name": "Kiven Kovat",
-      "points": 553,
+      "points": 554,
       "players": [
         {
           "draft_number": 2,
@@ -745,12 +745,12 @@
           "position": "H",
           "nhl_id": 8478445,
           "matched_name": "Mathew Barzal",
-          "goals": 3,
+          "goals": 4,
           "assists": 7,
           "wins": 0,
           "shutouts": 0,
-          "points": 10,
-          "games_played": 16,
+          "points": 11,
+          "games_played": 17,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1556,7 +1556,7 @@
     {
       "coach": "Juho",
       "name": "Hockey Pucks",
-      "points": 534,
+      "points": 538,
       "players": [
         {
           "draft_number": 4,
@@ -1760,11 +1760,11 @@
           "nhl_id": 8485366,
           "matched_name": "Matthew Schaefer",
           "goals": 9,
-          "assists": 20,
+          "assists": 22,
           "wins": 0,
           "shutouts": 0,
-          "points": 29,
-          "games_played": 34,
+          "points": 31,
+          "games_played": 35,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1836,10 +1836,10 @@
           "matched_name": "Ilya Sorokin",
           "goals": 0,
           "assists": 0,
-          "wins": 13,
+          "wins": 14,
           "shutouts": 1,
-          "points": 28,
-          "games_played": 24,
+          "points": 30,
+          "games_played": 25,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1864,7 +1864,7 @@
     {
       "coach": "Riku",
       "name": "Söhlöt",
-      "points": 477,
+      "points": 479,
       "players": [
         {
           "draft_number": 1,
@@ -1932,12 +1932,12 @@
           "position": "H",
           "nhl_id": 8478483,
           "matched_name": "Mitch Marner",
-          "goals": 6,
-          "assists": 33,
+          "goals": 7,
+          "assists": 34,
           "wins": 0,
           "shutouts": 0,
-          "points": 39,
-          "games_played": 33,
+          "points": 41,
+          "games_played": 34,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -2072,7 +2072,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 12,
-          "games_played": 35,
+          "games_played": 36,
           "status": "ok",
           "stats_source": "game-log"
         },
