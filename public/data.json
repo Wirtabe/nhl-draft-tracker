@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:10:29.920685+00:00",
+  "generated_at": "2026-12-20T19:30:43.471598+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -324,7 +324,7 @@
     {
       "coach": "Jarno",
       "name": "Old Stars",
-      "points": 571,
+      "points": 574,
       "players": [
         {
           "draft_number": 6,
@@ -467,12 +467,12 @@
           "position": "H",
           "nhl_id": 8480208,
           "matched_name": "Drake Batherson",
-          "goals": 13,
-          "assists": 12,
+          "goals": 15,
+          "assists": 13,
           "wins": 0,
           "shutouts": 0,
-          "points": 25,
-          "games_played": 37,
+          "points": 28,
+          "games_played": 38,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -940,7 +940,7 @@
     {
       "coach": "Aleksi",
       "name": "Titta på ylähylly",
-      "points": 554,
+      "points": 555,
       "players": [
         {
           "draft_number": 3,
@@ -1088,7 +1088,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 24,
-          "games_played": 37,
+          "games_played": 38,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1189,11 +1189,11 @@
           "nhl_id": 8482105,
           "matched_name": "Jake Sanderson",
           "goals": 3,
-          "assists": 15,
+          "assists": 16,
           "wins": 0,
           "shutouts": 0,
-          "points": 18,
-          "games_played": 29,
+          "points": 19,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1248,7 +1248,7 @@
     {
       "coach": "Juho",
       "name": "Hockey Pucks",
-      "points": 550,
+      "points": 551,
       "players": [
         {
           "draft_number": 4,
@@ -1512,11 +1512,11 @@
           "nhl_id": 8478469,
           "matched_name": "Thomas Chabot",
           "goals": 2,
-          "assists": 16,
+          "assists": 17,
           "wins": 0,
           "shutouts": 0,
-          "points": 18,
-          "games_played": 33,
+          "points": 19,
+          "games_played": 34,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1556,7 +1556,7 @@
     {
       "coach": "Valtteri",
       "name": "Pallivahan Pallo",
-      "points": 545,
+      "points": 547,
       "players": [
         {
           "draft_number": 5,
@@ -1609,12 +1609,12 @@
           "position": "H",
           "nhl_id": 8482116,
           "matched_name": "Tim Stützle",
-          "goals": 19,
-          "assists": 22,
+          "goals": 20,
+          "assists": 23,
           "wins": 0,
           "shutouts": 0,
-          "points": 41,
-          "games_played": 37,
+          "points": 43,
+          "games_played": 38,
           "status": "ok",
           "stats_source": "game-log"
         },
