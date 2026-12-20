@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:30:43.471598+00:00",
+  "generated_at": "2026-12-20T22:41:59.266701+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -1058,7 +1058,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 17,
-          "games_played": 27,
+          "games_played": 28,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1248,7 +1248,7 @@
     {
       "coach": "Juho",
       "name": "Hockey Pucks",
-      "points": 551,
+      "points": 552,
       "players": [
         {
           "draft_number": 4,
@@ -1466,12 +1466,12 @@
           "position": "P",
           "nhl_id": 8479325,
           "matched_name": "Charlie McAvoy",
-          "goals": 3,
+          "goals": 4,
           "assists": 18,
           "wins": 0,
           "shutouts": 0,
-          "points": 21,
-          "games_played": 29,
+          "points": 22,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1556,7 +1556,7 @@
     {
       "coach": "Valtteri",
       "name": "Pallivahan Pallo",
-      "points": 547,
+      "points": 548,
       "players": [
         {
           "draft_number": 5,
@@ -1584,7 +1584,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 35,
-          "games_played": 29,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1670,11 +1670,11 @@
           "nhl_id": 8481533,
           "matched_name": "Trevor Zegras",
           "goals": 7,
-          "assists": 11,
+          "assists": 12,
           "wins": 0,
           "shutouts": 0,
-          "points": 18,
-          "games_played": 37,
+          "points": 19,
+          "games_played": 38,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1854,7 +1854,7 @@
           "wins": 13,
           "shutouts": 1,
           "points": 29,
-          "games_played": 25,
+          "games_played": 26,
           "status": "ok",
           "stats_source": "game-log"
         }
@@ -1982,7 +1982,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 33,
-          "games_played": 35,
+          "games_played": 36,
           "status": "ok",
           "stats_source": "game-log"
         },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:30:43.471800+00:00",
+  "generated_at": "2026-12-20T22:41:59.267021+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -433,7 +433,7 @@
         528,
         538,
         550,
-        551
+        552
       ]
     },
     {
@@ -520,7 +520,7 @@
         526,
         539,
         545,
-        547
+        548
       ]
     },
     {
@@ -1665,8 +1665,8 @@
         "Söhlöt": 485,
         "Kiven Kovat": 562,
         "Titta på ylähylly": 555,
-        "Hockey Pucks": 551,
-        "Pallivahan Pallo": 547,
+        "Hockey Pucks": 552,
+        "Pallivahan Pallo": 548,
         "Old Stars": 574,
         "Häpykarvan Lämäri": 623
       }
