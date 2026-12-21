@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:41:59.266701+00:00",
+  "generated_at": "2026-12-21T01:57:08.049348+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -16,7 +16,7 @@
     {
       "coach": "Janne",
       "name": "Häpykarvan Lämäri",
-      "points": 623,
+      "points": 624,
       "players": [
         {
           "draft_number": 7,
@@ -220,11 +220,11 @@
           "nhl_id": 8481542,
           "matched_name": "Moritz Seider",
           "goals": 1,
-          "assists": 19,
+          "assists": 20,
           "wins": 0,
           "shutouts": 0,
-          "points": 20,
-          "games_played": 35,
+          "points": 21,
+          "games_played": 36,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -412,7 +412,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 26,
-          "games_played": 32,
+          "games_played": 33,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -632,7 +632,7 @@
     {
       "coach": "Akseli",
       "name": "Kiven Kovat",
-      "points": 562,
+      "points": 564,
       "players": [
         {
           "draft_number": 2,
@@ -656,11 +656,11 @@
           "nhl_id": 8476460,
           "matched_name": "Mark Scheifele",
           "goals": 13,
-          "assists": 28,
+          "assists": 29,
           "wins": 0,
           "shutouts": 0,
-          "points": 41,
-          "games_played": 37,
+          "points": 42,
+          "games_played": 38,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -881,11 +881,11 @@
           "nhl_id": 8481581,
           "matched_name": "Thomas Harley",
           "goals": 3,
-          "assists": 16,
+          "assists": 17,
           "wins": 0,
           "shutouts": 0,
-          "points": 19,
-          "games_played": 34,
+          "points": 20,
+          "games_played": 35,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -940,7 +940,7 @@
     {
       "coach": "Aleksi",
       "name": "Titta på ylähylly",
-      "points": 555,
+      "points": 559,
       "players": [
         {
           "draft_number": 3,
@@ -948,12 +948,12 @@
           "position": "H",
           "nhl_id": 8476453,
           "matched_name": "Nikita Kucherov",
-          "goals": 12,
+          "goals": 13,
           "assists": 25,
           "wins": 0,
           "shutouts": 0,
-          "points": 37,
-          "games_played": 28,
+          "points": 38,
+          "games_played": 29,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -964,11 +964,11 @@
           "nhl_id": 8480027,
           "matched_name": "Jason Robertson",
           "goals": 18,
-          "assists": 25,
+          "assists": 26,
           "wins": 0,
           "shutouts": 0,
-          "points": 43,
-          "games_played": 34,
+          "points": 44,
+          "games_played": 35,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -979,11 +979,11 @@
           "nhl_id": 8478398,
           "matched_name": "Kyle Connor",
           "goals": 26,
-          "assists": 19,
+          "assists": 20,
           "wins": 0,
           "shutouts": 0,
-          "points": 45,
-          "games_played": 37,
+          "points": 46,
+          "games_played": 38,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -998,7 +998,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 38,
-          "games_played": 35,
+          "games_played": 36,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1009,11 +1009,11 @@
           "nhl_id": 8482078,
           "matched_name": "Lucas Raymond",
           "goals": 13,
-          "assists": 21,
+          "assists": 22,
           "wins": 0,
           "shutouts": 0,
-          "points": 34,
-          "games_played": 35,
+          "points": 35,
+          "games_played": 36,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1163,7 +1163,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 27,
-          "games_played": 35,
+          "games_played": 36,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1248,7 +1248,7 @@
     {
       "coach": "Juho",
       "name": "Hockey Pucks",
-      "points": 552,
+      "points": 554,
       "players": [
         {
           "draft_number": 4,
@@ -1286,12 +1286,12 @@
           "position": "H",
           "nhl_id": 8482740,
           "matched_name": "Wyatt Johnston",
-          "goals": 15,
-          "assists": 21,
+          "goals": 16,
+          "assists": 22,
           "wins": 0,
           "shutouts": 0,
-          "points": 36,
-          "games_played": 32,
+          "points": 38,
+          "games_played": 33,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1486,7 +1486,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 14,
-          "games_played": 22,
+          "games_played": 23,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1764,7 +1764,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 21,
-          "games_played": 29,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1864,7 +1864,7 @@
     {
       "coach": "Riku",
       "name": "Söhlöt",
-      "points": 485,
+      "points": 488,
       "players": [
         {
           "draft_number": 1,
@@ -1992,12 +1992,12 @@
           "position": "H",
           "nhl_id": 8479337,
           "matched_name": "Alex DeBrincat",
-          "goals": 12,
+          "goals": 13,
           "assists": 13,
           "wins": 0,
           "shutouts": 0,
-          "points": 25,
-          "games_played": 35,
+          "points": 26,
+          "games_played": 36,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -2127,12 +2127,12 @@
           "position": "P",
           "nhl_id": 8475753,
           "matched_name": "Justin Faulk",
-          "goals": 5,
-          "assists": 8,
+          "goals": 6,
+          "assists": 9,
           "wins": 0,
           "shutouts": 0,
-          "points": 13,
-          "games_played": 35,
+          "points": 15,
+          "games_played": 36,
           "status": "ok",
           "stats_source": "game-log"
         },
