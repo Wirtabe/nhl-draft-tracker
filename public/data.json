@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:47:59.231771+00:00",
+  "generated_at": "2026-12-22T01:16:11.494613+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -74,7 +74,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 38,
-          "games_played": 37,
+          "games_played": 38,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -632,7 +632,7 @@
     {
       "coach": "Akseli",
       "name": "Kiven Kovat",
-      "points": 569,
+      "points": 570,
       "players": [
         {
           "draft_number": 2,
@@ -761,11 +761,11 @@
           "nhl_id": 8477949,
           "matched_name": "Alex Tuch",
           "goals": 16,
-          "assists": 9,
+          "assists": 10,
           "wins": 0,
           "shutouts": 0,
-          "points": 25,
-          "games_played": 33,
+          "points": 26,
+          "games_played": 34,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -810,7 +810,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 11,
-          "games_played": 33,
+          "games_played": 34,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -840,7 +840,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 25,
-          "games_played": 37,
+          "games_played": 38,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -940,7 +940,7 @@
     {
       "coach": "Aleksi",
       "name": "Titta på ylähylly",
-      "points": 560,
+      "points": 564,
       "players": [
         {
           "draft_number": 3,
@@ -1220,10 +1220,10 @@
           "matched_name": "Logan Thompson",
           "goals": 0,
           "assists": 1,
-          "wins": 14,
-          "shutouts": 2,
-          "points": 33,
-          "games_played": 26,
+          "wins": 15,
+          "shutouts": 3,
+          "points": 37,
+          "games_played": 27,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1306,7 +1306,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 28,
-          "games_played": 37,
+          "games_played": 38,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1426,7 +1426,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 18,
-          "games_played": 27,
+          "games_played": 28,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -2027,7 +2027,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 21,
-          "games_played": 35,
+          "games_played": 36,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -2042,7 +2042,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 18,
-          "games_played": 25,
+          "games_played": 26,
           "status": "ok",
           "stats_source": "game-log"
         },
