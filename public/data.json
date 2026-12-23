@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:58:35.266466+00:00",
+  "generated_at": "2026-12-23T21:11:12.043252+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -940,7 +940,7 @@
     {
       "coach": "Akseli",
       "name": "Kiven Kovat",
-      "points": 580,
+      "points": 581,
       "players": [
         {
           "draft_number": 2,
@@ -1129,10 +1129,10 @@
           "nhl_id": 8478460,
           "matched_name": "Zach Werenski",
           "goals": 9,
-          "assists": 24,
+          "assists": 25,
           "wins": 0,
           "shutouts": 0,
-          "points": 33,
+          "points": 34,
           "games_played": 36,
           "status": "ok",
           "stats_source": "game-log"

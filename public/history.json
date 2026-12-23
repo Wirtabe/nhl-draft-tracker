@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:58:35.266704+00:00",
+  "generated_at": "2026-12-23T21:11:12.043430+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -265,7 +265,7 @@
         562,
         569,
         574,
-        580
+        581
       ]
     },
     {
@@ -1703,7 +1703,7 @@
       "date": "2026-12-22",
       "teams": {
         "Söhlöt": 504,
-        "Kiven Kovat": 580,
+        "Kiven Kovat": 581,
         "Titta på ylähylly": 582,
         "Hockey Pucks": 580,
         "Pallivahan Pallo": 562,
