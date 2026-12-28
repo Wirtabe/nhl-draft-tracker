@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:55:09.193895+00:00",
+  "generated_at": "2026-12-28T00:50:55.766210+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -149,7 +149,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 18,
-          "games_played": 22,
+          "games_played": 23,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -750,7 +750,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 19,
-          "games_played": 29,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1674,7 +1674,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 20,
-          "games_played": 39,
+          "games_played": 40,
           "status": "ok",
           "stats_source": "game-log"
         },
