@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:19:24.150559+00:00",
+  "generated_at": "2026-12-31T00:36:34.017890+00:00",
   "season": "2026-2027",
   "season_id": "20262027",
   "game_type": 2,
@@ -632,7 +632,7 @@
     {
       "coach": "Aleksi",
       "name": "Titta på ylähylly",
-      "points": 609,
+      "points": 611,
       "players": [
         {
           "draft_number": 3,
@@ -840,7 +840,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 17,
-          "games_played": 25,
+          "games_played": 26,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -912,10 +912,10 @@
           "matched_name": "Logan Thompson",
           "goals": 0,
           "assists": 1,
-          "wins": 17,
+          "wins": 18,
           "shutouts": 3,
-          "points": 41,
-          "games_played": 29,
+          "points": 43,
+          "games_played": 30,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -940,7 +940,7 @@
     {
       "coach": "Juho",
       "name": "Hockey Pucks",
-      "points": 608,
+      "points": 609,
       "players": [
         {
           "draft_number": 4,
@@ -1144,11 +1144,11 @@
           "nhl_id": 8485366,
           "matched_name": "Matthew Schaefer",
           "goals": 13,
-          "assists": 23,
+          "assists": 24,
           "wins": 0,
           "shutouts": 0,
-          "points": 36,
-          "games_played": 39,
+          "points": 37,
+          "games_played": 40,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1223,7 +1223,7 @@
           "wins": 14,
           "shutouts": 1,
           "points": 30,
-          "games_played": 26,
+          "games_played": 27,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1248,7 +1248,7 @@
     {
       "coach": "Akseli",
       "name": "Kiven Kovat",
-      "points": 607,
+      "points": 608,
       "players": [
         {
           "draft_number": 2,
@@ -1366,7 +1366,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 14,
-          "games_played": 21,
+          "games_played": 22,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1376,12 +1376,12 @@
           "position": "H",
           "nhl_id": 8477949,
           "matched_name": "Alex Tuch",
-          "goals": 19,
+          "goals": 20,
           "assists": 10,
           "wins": 0,
           "shutouts": 0,
-          "points": 29,
-          "games_played": 36,
+          "points": 30,
+          "games_played": 37,
           "status": "ok",
           "stats_source": "game-log"
         },
@@ -1426,7 +1426,7 @@
           "wins": 0,
           "shutouts": 0,
           "points": 13,
-          "games_played": 36,
+          "games_played": 37,
           "status": "ok",
           "stats_source": "game-log"
         },
